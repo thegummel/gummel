@@ -262,6 +262,17 @@ th,td{text-align:left;padding:.8em;border:1px solid #767674;font-weight:400}
 }
 @media(max-width:760px){.wave{mask-image:linear-gradient(transparent 25%,black 55%);width:260%;left:-83%;top:71%}.hero{padding-block:32px}.sheet{border-radius:15px}}
 @media(forced-colors:active){.copy em{color:CanvasText}}
+
+#modal [hidden]{display:none}
+#modal .trap{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+#modal .permission{display:flex;align-items:flex-start;gap:12px;line-height:1.4;margin:16px 0}
+#consent{width:20px;height:20px;flex-shrink:0;margin:0;accent-color:#e4b780}
+#modal label{font-size:15px}#modal input,#modal select{font-size:16px;padding:12px}
+#modal .note,#summary{font-size:15px;margin:12px 0}
+#modal #summary,#modal #result{color:#f5cf95;overflow-wrap:anywhere}
+#modal #result:empty{display:none}
+#modal .btn{width:100%;justify-content:center}#modal .btn:disabled{opacity:.6}
+#modal .row{margin-bottom:20px}
 </style>
 <main><div class="wrap"><header><a class="logo" href="#"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-25 -25 50 50" fill="url(#metal)"><defs><linearGradient id="metal" x2="1" y2="1"><stop stop-color="#6AADD2"/><stop offset=".42" stop-color="#FEFDF5"/><stop offset=".68" stop-color="#C0905C"/><stop offset="1" stop-color="#FFE0A9"/></linearGradient></defs><path transform="rotate(0)" d="M-4 -3 C-1 -19 19 -21 24 0 C17 -11 4 -13 -4 -3Z"/><path transform="rotate(45)" d="M-4 -3 C-1 -19 19 -21 24 0 C17 -11 4 -13 -4 -3Z"/><path transform="rotate(90)" d="M-4 -3 C-1 -19 19 -21 24 0 C17 -11 4 -13 -4 -3Z"/><path transform="rotate(135)" d="M-4 -3 C-1 -19 19 -21 24 0 C17 -11 4 -13 -4 -3Z"/><path transform="rotate(180)" d="M-4 -3 C-1 -19 19 -21 24 0 C17 -11 4 -13 -4 -3Z"/><path transform="rotate(225)" d="M-4 -3 C-1 -19 19 -21 24 0 C17 -11 4 -13 -4 -3Z"/><path transform="rotate(270)" d="M-4 -3 C-1 -19 19 -21 24 0 C17 -11 4 -13 -4 -3Z"/><path transform="rotate(315)" d="M-4 -3 C-1 -19 19 -21 24 0 C17 -11 4 -13 -4 -3Z"/></svg>UNIUMM</a><nav id="nav"><a href="#sample">Пример перевода</a><a href="#work">Услуги</a><a href="#cost">Стоимость</a><a href="#contact">Вопросы</a></nav><button class="btn outline" data-open>Обсудить проект <i>↗</i></button><button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Меню">☰</button></header><div class="hero">
 <svg class="wave" aria-hidden="true" viewBox="0 0 1450 800" fill="none" stroke="url(#flux)"><defs><linearGradient id="flux"><stop stop-color="#65bfff" stop-opacity="0"/><stop offset=".36" stop-color="#80cfff"/><stop offset=".5" stop-color="#fff5d8"/><stop offset=".74" stop-color="#428ce3"/><stop offset=".9" stop-color="#ffce88"/><stop offset="1" stop-color="#fff"/></linearGradient></defs><path d="M-70 550 C350 620 470 70 820 300 S1120 750 1570 40" stroke-width="3" opacity="0.67"/><path d="M-70 552 C350 614 470 81 820 302 S1120 736 1570 46" stroke-width="1" opacity="0.12"/><path d="M-70 554 C350 608 470 92 820 304 S1120 722 1570 52" stroke-width="1" opacity="0.12"/><path d="M-70 556 C350 602 470 103 820 306 S1120 708 1570 58" stroke-width="1" opacity="0.12"/><path d="M-70 558 C350 596 470 114 820 308 S1120 694 1570 64" stroke-width="1" opacity="0.12"/><path d="M-70 560 C350 590 470 125 820 310 S1120 680 1570 70" stroke-width="1" opacity="0.12"/><path d="M-70 562 C350 584 470 136 820 312 S1120 666 1570 76" stroke-width="1" opacity="0.12"/><path d="M-70 564 C350 578 470 147 820 314 S1120 652 1570 82" stroke-width="1" opacity="0.12"/><path d="M-70 566 C350 572 470 158 820 316 S1120 638 1570 88" stroke-width="1" opacity="0.12"/><path d="M-70 568 C350 566 470 169 820 318 S1120 624 1570 94" stroke-width="1" opacity="0.12"/><path d="M-70 570 C350 560 470 180 820 320 S1120 610 1570 100" stroke-width="1" opacity="0.12"/><path d="M-70 572 C350 554 470 191 820 322 S1120 596 1570 106" stroke-width="1" opacity="0.12"/><path d="M-70 574 C350 548 470 202 820 324 S1120 582 1570 112" stroke-width="3" opacity="0.67"/><path d="M-70 576 C350 542 470 213 820 326 S1120 568 1570 118" stroke-width="1" opacity="0.12"/><path d="M-70 578 C350 536 470 224 820 328 S1120 554 1570 124" stroke-width="1" opacity="0.12"/><path d="M-70 580 C350 530 470 235 820 330 S1120 540 1570 130" stroke-width="1" opacity="0.12"/><path d="M-70 582 C350 524 470 246 820 332 S1120 526 1570 136" stroke-width="1" opacity="0.12"/><path d="M-70 584 C350 518 470 257 820 334 S1120 512 1570 142" stroke-width="1" opacity="0.12"/><path d="M-70 586 C350 512 470 268 820 336 S1120 498 1570 148" stroke-width="1" opacity="0.12"/><path d="M-70 588 C350 506 470 279 820 338 S1120 484 1570 154" stroke-width="1" opacity="0.12"/><path d="M-70 590 C350 500 470 290 820 340 S1120 470 1570 160" stroke-width="1" opacity="0.12"/><path d="M-70 592 C350 494 470 301 820 342 S1120 456 1570 166" stroke-width="1" opacity="0.12"/><path d="M-70 594 C350 488 470 312 820 344 S1120 442 1570 172" stroke-width="1" opacity="0.12"/><path d="M-70 596 C350 482 470 323 820 346 S1120 428 1570 178" stroke-width="1" opacity="0.12"/><path d="M-70 598 C350 476 470 334 820 348 S1120 414 1570 184" stroke-width="3" opacity="0.67"/><path d="M-70 600 C350 470 470 345 820 350 S1120 400 1570 190" stroke-width="1" opacity="0.12"/><path d="M-70 602 C350 464 470 356 820 352 S1120 386 1570 196" stroke-width="1" opacity="0.12"/><path d="M-70 604 C350 458 470 367 820 354 S1120 372 1570 202" stroke-width="1" opacity="0.12"/><path d="M-70 606 C350 452 470 378 820 356 S1120 358 1570 208" stroke-width="1" opacity="0.12"/><path d="M-70 608 C350 446 470 389 820 358 S1120 344 1570 214" stroke-width="1" opacity="0.12"/><path d="M-70 610 C350 440 470 400 820 360 S1120 330 1570 220" stroke-width="1" opacity="0.12"/><path d="M-70 612 C350 434 470 411 820 362 S1120 316 1570 226" stroke-width="1" opacity="0.12"/><path d="M-70 614 C350 428 470 422 820 364 S1120 302 1570 232" stroke-width="1" opacity="0.12"/><path d="M-70 616 C350 422 470 433 820 366 S1120 288 1570 238" stroke-width="1" opacity="0.12"/><path d="M-70 618 C350 416 470 444 820 368 S1120 274 1570 244" stroke-width="1" opacity="0.12"/><path d="M-70 620 C350 410 470 455 820 370 S1120 260 1570 250" stroke-width="1" opacity="0.12"/><path d="M-70 622 C350 404 470 466 820 372 S1120 246 1570 256" stroke-width="3" opacity="0.67"/><path d="M-70 624 C350 398 470 477 820 374 S1120 232 1570 262" stroke-width="1" opacity="0.12"/></svg><div class="copy">
@@ -284,7 +295,7 @@ th,td{text-align:left;padding:.8em;border:1px solid #767674;font-weight:400}
 <div class="offer"><section class="wrap"><div class="tag">Бесплатный пробный перевод</div>
 <h2>Сначала проверьте нас на своей инструкции</h2>
 <div class="steps"><article><small>01</small><h3>Выберите фрагмент</h3><p>Возьмите 2-3 страницы на английском с таблицей или сложными терминами. Удалите данные клиента и серийные номера.</p></article>
-<article><small>02</small><h3>Отправьте запрос</h3><p>Укажите модель оборудования и срок. Мы согласуем по почте, как передать обезличенный DOCX до 15 000 знаков.</p></article>
+<article><small>02</small><h3>Отправьте запрос</h3><p>Оставьте почту или телефон. Согласуем, как передать обезличенный DOCX до 15 000 знаков.</p></article>
 <article><small>03</small><h3>Оцените результат</h3><p>Получите перевод в Word, мини-словарь и один раунд правок. Решение о полном заказе примете после проверки.</p></article></div>
 <button data-open class="btn">Запросить бесплатный перевод ↗</button></section></div>
 <div class="light audit"><section id="protocol" class="wrap">
@@ -296,23 +307,83 @@ th,td{text-align:left;padding:.8em;border:1px solid #767674;font-weight:400}
 <article class="paper"><small>Из протокола расхождений</small><h3>Вопрос производителю</h3><p lang="en" id="question">Table 3 on page 12 specifies a diameter of 25 mm for shaft 04, while drawing 7 on page 18 shows 30 mm. Please confirm the correct diameter and provide a revised document.</p><button aria-live="polite" id="ask">Скопировать вопрос ↗</button></article></div></section></div><div class="wrap"><section id="work"><div class="tag">Услуги</div><h2>Что вы получите</h2><div class="grid"><article><h3>Технический перевод</h3><p>Руководство или спецификация на русском в редактируемом Word. Сохраняем коды ошибок, единицы измерения, допуски и надписи на панели оборудования.</p></article><article><h3>Перевод с вёрсткой</h3><p>К Word добавляем PDF. Восстанавливаем структуру разделов и таблиц, связываем подписи с иллюстрациями, чтобы нужную операцию было легко найти.</p></article><article><h3>Перевод, вёрстка и аудит</h3><p>Дополнительно сверяем данные в оригинале. Передаём протокол расхождений с вопросами заводу. Если расхождений нет, указываем объём проверки.</p></article></div></section></div>
 <div class="light"><section id="cost" class="wrap split"><div><div class="tag">Предварительная оценка</div><h2>Стоимость перевода</h2><p>Одна расчётная страница включает 1&nbsp;800 знаков исходного текста с пробелами. Минимальный заказ 2&nbsp;900&nbsp;₽.</p><p class="note">Пробный фрагмент бесплатный. Сканы, сложные схемы и формулы оценим отдельно после просмотра файла.</p></div><div><label>Знаков с пробелами<input id="count" inputmode="numeric" aria-describedby="total" required type="number" min="1" max="99999999" value="36000"></label><label>Состав работ<select id="rate"><option value="199">Перевод · 199 ₽/стр.</option><option value="249" selected>Перевод с вёрсткой · 249 ₽/стр.</option><option value="299">С вёрсткой и аудитом · 299 ₽/стр.</option></select><span id="rateText" aria-hidden="true"></span></label><div class="row"><output for="count rate" id="total" aria-live="polite"></output><button class="btn" id="estimate" data-open>Запросить смету ↗</button></div></div></section></div>
 <div class="wrap"><section class="split" id="contact"><div><div class="tag">Вопросы и ответы</div><h2>Проверьте перевод на своём документе</h2><p>Бесплатно переведём фрагмент за 1-2 рабочих дня после согласования. Без предоплаты и обязательств.</p><button class="btn" data-open>Запросить бесплатный перевод <i>↗</i></button></div><div><details open><summary>Какой фрагмент выбрать?</summary><p>Подойдёт обезличенный английский DOCX на 2-3 страницы с типовой таблицей, до 15&nbsp;000 знаков. Удалите контакты, серийные номера и закрытые данные.</p></details><details><summary>Что входит в образец?</summary><p>Русский текст в Word, простые таблицы, мини-словарь и один раунд правок. При наличии спорных мест приложим вопросы производителю.</p></details><details><summary>Как вы используете ИИ?</summary><p>ИИ помогает подготовить черновик перевода. До начала работы согласуем способ обработки файла и объём ручной сверки. Вопросы по спорным размерам адресуем производителю.</p></details><details><summary>Как согласуем полный заказ?</summary><p>Уточним модель, объём, оформление и допустимый способ обработки файлов. Согласуем цену и срок до начала работ.</p></details></div></section><footer><a href="mailto:info@uniumm.ru">info@uniumm.ru</a><a class="logo" href="#">UNIUMM</a><a href="#">Наверх ↑</a></footer></div></main>
-<dialog id="modal" aria-labelledby="modalTitle"><div class="row"><h3 id="modalTitle">Заявка на перевод</h3><button class="close" aria-label="Закрыть" onclick="modal.close()">×</button></div><p>Укажите модель и срок. Кнопка откроет ваше почтовое приложение. Проверьте письмо и отправьте его самостоятельно.</p><textarea id="draft" aria-label="Текст заявки"></textarea><a class="btn" id="mail">Открыть письмо ↗</a><button aria-live="polite" id="copy">Скопировать текст</button><p>Если почта не открылась, напишите на <a href="mailto:info@uniumm.ru">info@uniumm.ru</a>. Передавайте только обезличенный фрагмент.</p></dialog><script>
-const $=s=>document.querySelector(s),count=$('#count'),rate=$('#rate'),total=$('#total'),modal=$('#modal'),draft=$('#draft'),copy=$('#copy');
+<dialog id="modal" aria-labelledby="modalTitle">
+<div class="row"><h3 id="modalTitle">Заявка на перевод</h3><button class="close" aria-label="Закрыть" onclick="document.getElementById('modal').close()">×</button></div>
+<form id="leadForm" method="dialog">
+<label>Услуга<select id="service">
+<option value="trial">Пробный перевод</option><option value="project">Обсудить проект</option>
+<option value="199">Перевод</option><option value="249">Перевод с вёрсткой</option><option value="299">С вёрсткой и аудитом</option>
+</select></label>
+<p id="summary"></p>
+<label>Электронная почта или телефон<input id="contactField" required maxlength="254" placeholder="name@example.ru или +7 900 000 00 00" aria-describedby="result"></label>
+<label class="trap" aria-hidden="true">Ваш сайт<input id="website" tabindex="-1" autocomplete="off"></label>
+<p class="note">Файлы не нужны. Способ передачи документов согласуем отдельно.</p>
+<label class="permission"><input id="consent" type="checkbox" required>Согласен на обработку контакта и параметров заявки для ответа на мой запрос.</label>
+<button id="submitLead" class="btn" type="submit" disabled>Отправить заявку</button>
+</form>
+<p id="result" role="status" aria-live="polite" tabindex="-1"></p>
+<button id="done" class="btn" hidden>Готово</button>
+<p class="note">Связаться напрямую: <a href="mailto:info@uniumm.ru">info@uniumm.ru</a></p>
+</dialog><script>
+const $=s=>document.querySelector(s),count=$('#count'),rate=$('#rate'),total=$('#total'),modal=$('#modal');
 function calc(){let n=+count.value,ok=n>0&&count.validity.valid;$('#estimate').disabled=!ok;
  count.setAttribute('aria-invalid',!ok);
  total.classList.toggle('error',!ok);
  $('#rateText').textContent=rate.selectedIndex===2?rate.selectedOptions[0].text:"";
  total.textContent=ok?Math.max(2900,Math.ceil(n*rate.value/1800)).toLocaleString('ru')+' ₽':'Введите целое число от 1 до 99 999 999'}
 count.oninput=rate.onchange=calc;calc();
-const drafts=new Map();let key;
-document.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>{key=b.id==='estimate'?count.value+'-'+rate.value:b.closest('header')?'project':'sample';
- draft.value=drafts.get(key)??'Здравствуйте! '+(b.id==='estimate'?'Прошу уточнить смету. '+rate.selectedOptions[0].text+', '+count.value+' знаков. Ориентир '+total.textContent+'.':(b.closest("header")?"Хочу обсудить перевод технической документации.":"Хочу получить бесплатный образец перевода с английского на русский."))+'\nОборудование и модель: \nТип документа: \nЖелаемый срок: ';copy.textContent='Скопировать текст';updateMail();$('#modalTitle').textContent=b.id==='estimate'?'Запросить смету':b.closest('header')?'Обсудить проект':'Бесплатный образец';
-$('#modal p').textContent=key==='sample'?'Укажите модель и срок. Откройте письмо и отправьте его из своей почты. Файл пока не нужен, способ передачи согласуем в ответном письме.':'Укажите модель и срок. Проверьте и отправьте письмо в своём почтовом приложении.';
-modal.showModal()});
-copy.onclick=async()=>{try{await navigator.clipboard.writeText(draft.value);copy.textContent='Скопировано ✓'}catch{draft.select();copy.textContent=document.execCommand('copy')?'Скопировано ✓':'Скопируйте выделенный текст вручную'}};
-
-function updateMail(){$('#mail').href='mailto:info@uniumm.ru?subject='+encodeURIComponent('UNIUMM | Запрос на перевод')+'&body='+encodeURIComponent(draft.value)}
-draft.oninput=()=>{drafts.set(key,draft.value);copy.textContent='Скопировать текст';updateMail()};
+const form=$('#leadForm'),service=$('#service'),field=$('#contactField'),submitLead=$('#submitLead'),result=$('#result'),done=$('#done');
+let busy=false,success=false,prev='',idempotency='',volume=0;
+function describe(){
+ const paid=Number(service.value);
+ $('#summary').textContent=paid?'По калькулятору: '+volume.toLocaleString('ru')+' знаков · ориентир '+Math.max(2900,Math.ceil(volume*paid/1800)).toLocaleString('ru')+' ₽':
+ service.value==='trial'?'2-3 страницы бесплатно':'Стоимость уточним после обсуждения задачи';
+}
+service.onchange=describe;
+field.oninput=()=>{result.textContent=''};
+done.onclick=()=>modal.close();
+document.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>{
+ if(!busy){
+  if(success){form.reset();prev='';success=false}
+  volume=count.validity.valid?Number(count.value):0;
+  for(const opt of service.options)opt.disabled=!!Number(opt.value)&&!volume;
+  service.value=b.id==='estimate'?rate.value:b.closest('header')?'project':'trial';
+  describe();form.hidden=false;done.hidden=true;result.textContent='';
+ }
+ modal.showModal();
+});
+form.onsubmit=async e=>{
+ e.preventDefault();
+ if(busy||success)return;
+ let contact=field.value.trim();
+ if(!contact.includes('@'))contact=contact.replace(/[ ()-]/g,'');
+ if(!/^(?:[a-z0-9_+%-]+(?:\.[a-z0-9_+%-]+)*@(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,63}|\+?\d{10,15})$/i.test(contact)){
+  result.textContent='Укажите почту или телефон из 10-15 цифр.';field.focus();return
+ }
+ const body={contact,service:service.value,count:Number(service.value)?volume:0,website:$('#website').value,consent:$('#consent').checked};
+ const signature=JSON.stringify(body);
+ if(prev!==signature){
+  idempotency=Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>b.toString(16).padStart(2,'0')).join('');prev=signature;
+ }
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000);
+ busy=true;result.textContent='Сохраняем заявку…';
+ for(const item of form.elements)item.disabled=true;
+ try{
+  const res=await fetch('/api/leads',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...body,key:idempotency}),signal:controller.signal,redirect:'error'});
+  if(res.status===429){result.textContent='Слишком много попыток. Попробуйте через 10 минут.';return}
+  if(!res.ok)throw Error();
+  const data=await res.json();
+  if(!/^UN-\d{8}-[A-F0-9]{12}$/.test(data.id))throw Error();
+  success=true;form.hidden=true;done.hidden=false;
+  result.textContent='Заявка № '+data.id+' зарегистрирована. Сохраните номер для связи с нами.';
+  if(modal.open)result.focus();else modal.showModal();
+ }catch{
+  result.textContent='Не удалось подтвердить приём. Повторите отправку с теми же данными или напишите на info@uniumm.ru.';
+ }finally{
+  clearTimeout(timer);busy=false;for(const item of form.elements)item.disabled=false;
+ }
+};
+submitLead.disabled=false;
 const motion=matchMedia('(prefers-reduced-motion: reduce)');
 const menu=$('#menu'),nav=$('#nav');function show(on){nav.classList.toggle('open',on);menu.setAttribute('aria-expanded',on);menu.textContent=on?'×':'☰'}
 menu.onclick=()=>{
@@ -355,7 +426,7 @@ function changeExample(){
  scan();
 }
 $('#forward').onclick=$('#back').onclick=changeExample;
-for(const button of [copy,$('#ask')]){
+for(const button of [$('#ask')]){
  new MutationObserver(()=>{if(button.offsetWidth)reveal(button)}).observe(button,{childList:true});
 }
 </script></html>

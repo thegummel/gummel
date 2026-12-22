@@ -1,0 +1,21 @@
+[Unit]
+Description=UNIUMM website and lead queue
+After=network-online.target
+[Service]
+User=uniumm
+WorkingDirectory=/opt/uniumm
+StateDirectory=uniumm
+StateDirectoryMode=0700
+Environment=DATA_DIR=/var/lib/uniumm
+Environment=TRUST_PROXY=1
+EnvironmentFile=/etc/uniumm.env
+ExecStart=/opt/uniumm/.venv/bin/python /opt/uniumm/server.py
+Restart=always
+RestartSec=5
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+[Install]
+WantedBy=multi-user.target
