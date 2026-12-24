@@ -1,0 +1,465 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; frame-src https://formdesigner.ru; base-uri 'none'"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="spiral.svg"><meta name="description" content="Перевод руководств и спецификаций с английского и китайского на русский. Аудит исходной документации и вопросы для производителя."><title>UNIUMM | Технический перевод EN → RU и ZH → RU</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:auto;scroll-padding-top:20px}body{margin:0;background:#060B17;color:#FEFDF5;font:16px Arial,sans-serif;--a:#85e0ff;--l:#ffffff24}a,button{color:inherit;text-decoration:none;cursor:pointer;font:inherit}button{border:none;background:none}a:hover,button:hover{color:var(--a)}main{overflow:hidden}.wrap{width:min(88%,1340px);margin:auto}header,nav,.row,footer,.switch{display:flex;align-items:center;justify-content:space-between;gap:24px}header{height:94px;border-bottom:1px solid var(--l);position:relative;z-index:3;font-size:14px}.logo{display:flex;align-items:center;gap:11px;font:bold 24px Arial;letter-spacing:2px}.logo svg{width:37px;color:var(--a)}nav{gap:3vw;color:#cad6e5}.btn{display:inline-flex;align-items:center;justify-content:center;gap:28px;background:var(--a);color:#060B17;padding:20px 25px;border-radius:7px;font-size:16px;font-weight:600;transition:background-color .18s,color .18s,transform .18s}.btn:hover{background:#F0C893;color:#060B17;transform:none}.outline{border:1px solid #627483;background:transparent;color:white;padding:13px 19px;font-size:14px}i{font:21px Arial;font-style:normal}.hero{position:relative;display:flex;align-items:center;min-height:clamp(650px,79vh,910px);padding:75px 0}.copy{position:relative;z-index:1;pointer-events:auto}.tag,.label,small{font:12px monospace;letter-spacing:1.55px;color:var(--a);text-transform:uppercase}.tag:before{content:'';display:inline-block;width:29px;height:1px;background:currentColor;vertical-align:middle;margin-right:13px}h1,h2,h3,p{margin:0;font-weight:400}h1{font-size:clamp(55px,5.55vw,93px);line-height:1.02;letter-spacing:-.059em;margin:28px 0}em{color:var(--a);font-style:normal}p{color:#afc0d3;line-height:1.55;font-size:clamp(16px,1.3vw,20px)}.copy p{max-width: min(460px,40vw)}.actions{display:flex;gap:26px;align-items:center;margin-top:38px;font-size:15px}.art{position:absolute;width:60%;aspect-ratio:1.1;right:-6%;display:grid;place-items:center;isolation:isolate}.lines{position:absolute;width:100%;pointer-events:none}.lines{height:100%;stroke:#6AADD2;fill:none;stroke-width:.7}.label{position:absolute;letter-spacing:1px;font-size:11px;background:#091828cf;padding:6px;color:#ceefff}.one{top:9%;right:9%}.two{left:5%;top:71%}.switch{position:absolute;bottom:2%;right:10%;border:1px solid #395068;border-radius:6px;padding:3px;gap:2px;font:12px monospace}.switch button{padding:8px 13px;border-radius:4px}.switch [aria-pressed=true]{background:#D9AA70;color:#060B17}
+section,footer{border-top:1px solid var(--l);padding:85px 0}section{position:relative}h2{font-size:clamp(36px,4vw,68px);letter-spacing:-.05em;line-height:1.08;margin:20px 0 42px}h3{font-size:24px;letter-spacing:-.03em}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4vw}.grid article{border-top:1px solid #406078;padding-top:22px}.grid p,section p{font-size:17px}.grid h3{margin:26px 0 14px}.split{display:grid;grid-template-columns:1fr 1fr;gap:8%}.light{background:#F3F3EF;color:#0a1c30}.light p{color:#405772}.light .tag{color:#156082}label{display:block;font-size:15px;margin-bottom:20px}input,select,textarea{width:100%;background:white;color:#0a1c30;padding:16px;border:1px solid #b0bfce;border-radius:6px;font:17px Arial;margin-top:9px}output{font-size:36px;letter-spacing:-1px}.note{font-size:14px;margin-top:18px}details{border-bottom:1px solid var(--l);padding:24px 0}summary{cursor:pointer;font-size:20px}details p{margin-top:16px}footer{padding:32px 0;color:#afc0d3}dialog{background:#101A27;border:1px solid #445469;border-radius:15px;width:min(94%,510px);color:white;padding:28px}dialog::backdrop{background:#030913cc}dialog p{font-size:15px;margin:16px 0}textarea{height:170px;resize:vertical;font-size:16px;line-height:1.4}dialog .btn{width:100%;margin-top:18px}.close{font-size:26px}#contact .btn{margin-top:30px}
+@media(max-width:950px){nav{display:none}.actions{align-items:flex-start;flex-direction:column;gap:18px}h1{font-size:5.9vw}.label{font-size:9px}.grid h3{font-size:20px}}
+@media(max-width:720px){header{height:72px;gap:5px}.logo{font-size:17px;gap:5px}.logo svg{width:28px}.outline{font-size:12px;padding:10px;gap:6px}.hero{display:block;padding:48px 0 22px;min-height:auto}h1{font-size:10vw;margin:21px 0}.copy p{max-width:100%}.tag{font-size:10px}.art{position:relative;width:112%;right:6%;margin-top:14px}.actions{margin-top:24px;gap:14px}.btn:not(.outline){padding:16px 19px}.grid,.split{grid-template-columns:1fr;gap:34px}section{padding:54px 0}h2{margin-bottom:26px}.grid h3{margin:12px 0}.label{font-size:8px}.switch{right:7%;bottom:0}.one{right:4%}.two{left:4%}.row{flex-wrap:wrap;gap:12px}footer{font-size:12px}.light .btn{background:#122842;color:white}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+body{background:#060B17;--a:#E4B780;--l:#333A45}header{height:88px}.logo svg{width:45px}.logo{letter-spacing:.095em}.tag{letter-spacing:1.35px}.tag:before{width:22px}h1{font-size:clamp(50px,5.6vw,90px);line-height:1.035;letter-spacing:-.052em;font-weight:500}p{color:#b6bfc9}.hero{min-height:clamp(645px,50vw,820px)}.hero:before{content:'';position:absolute;inset:-20% -20% -10% 32%;background:radial-gradient(ellipse,#213B54 0%,transparent 66%);opacity:.68}.art{aspect-ratio:1;right:-3.5%;width:54%;isolation:auto}video{position:absolute;width:100%;mix-blend-mode:screen}.one{top:auto;bottom:88%;right:7%}.two{top:74%;left:1%;background:#0b1119;mix-blend-mode:normal;z-index:2}.label{background:none;color:#dce7f5}.switch{bottom:9%;right:6%;background:#101A27}.switch button{min-height:39px;min-width:42px}#pause{border-left:1px solid var(--l);margin-left:3px}.btn{border-radius:30px}.actions{gap:22px}.paper{background:#F9F8F3;color:#172331;padding:clamp(22px,3vw,48px);border-radius:5px;transform:rotate(1deg)}.paper small,.paper p{color:#35485c}.paper h3{font-size:clamp(24px,2.4vw,40px);margin:16px 0 25px;letter-spacing:-.035em}.paper .row{border-bottom:1px solid #bcc6ce;padding:15px 0}.paper b{display:block;margin:22px 0 12px;font-size:14px}.paper strong{font-size:22px}#protocol p{margin-bottom:22px}#ask{color:#00558a;padding:6px 0;border-bottom:1px solid}#menu{display:none}#copy{padding:19px 0 0;color:var(--a)}mark{background:#163448;color:#b5e7ff}.light .btn{background:#112332;color:white}.light .btn:hover{background:#234765}button:disabled{opacity:.48;cursor:default}footer{flex-wrap:wrap}footer .logo{order:-1}.grid h3{margin-top:4px}#protocol .split{align-items:center}.copy p{max-width:min(470px,40vw)}:focus-visible{outline:3px solid #E4B780;outline-offset:4px}
+@media(max-width:1100px){.actions{flex-direction:column;align-items:start}.hero{min-height:585px}.art{width:52%}nav{gap:18px}}
+@media(max-width:950px){#menu{display:block;font-size:23px;min-width:39px}header .btn{margin-left:auto}nav.open{display:grid;position:absolute;inset:100% 0 auto;background:#101A27;padding:24px;gap:24px;font-size:18px}.label{font-size:9px}.switch{bottom:2%}.art{right:-6%}.logo svg{width:34px}}
+@media(max-width:720px){header{height:72px}.hero{padding-top:40px}.copy p{max-width:100%}h1{font-size:10.6vw;line-height:1.06}.art{width:108%;right:4%;margin-top:26px}.tag{font-size:10px}.label{font-size:9px}.actions{gap:19px}.paper{transform:none}.one{bottom:88%}.switch{bottom:1%}.actions a{font-size:15px}footer .logo{width:100%}.hero:before{inset:32% -45% -10%}.copy{pointer-events:auto}header .outline{gap:3px}.logo{font-size:16px}.split{gap:29px}.row{gap:6px}.paper .row{font-size:14px}.paper strong{font-size:18px}dialog{padding:20px}}
+@media(max-width:380px){header i{display:none}header .outline{font-size:11px;padding:9px}.logo{font-size:14px}.logo svg{width:26px}.tag{letter-spacing:.6px}}
+@media(max-width:720px){.two{left:0;top:75%;font-size:8px}.switch{bottom:-3%}.art{margin-bottom:20px}}@media(min-width:951px) and (max-width:1100px){nav{gap:12px;font-size:13px}} @media(max-width:400px){select{font-size:14px}}
+/* Typography, controls and responsive layout */
+h2,h3{ text-wrap:balance }
+p{ text-wrap:pretty }
+.hero:before{pointer-events:none}
+.art video{aspect-ratio:1;object-fit:contain}
+.label{font:12px/1.3 monospace;letter-spacing:.06em;background:#060B17ed;border-radius:3px}
+.one{bottom:88%}.two{left:2%;top:74%}
+.switch button,#menu,.close{min-width:44px;min-height:44px}
+nav a,.actions a:last-child,footer a,#ask,#copy{display:inline-flex;align-items:center;min-height:44px}
+a,button,summary{transition:color .18s,background-color .18s}
+.btn:active:not(:disabled){transform:scale(.98)}
+.btn:disabled{transform:none}
+.light .btn:disabled{background:#405772;opacity:.65}
+.light :focus-visible,.paper :focus-visible{outline-color:#00558a}
+#ask:hover,.actions a:last-child:hover,#copy:hover,dialog p a{text-decoration:underline;text-underline-offset:4px}
+#copy{padding:0;margin-top:8px}
+.paper{transform:none}
+.paper strong,output{font-variant-numeric:tabular-nums;white-space:nowrap}
+#sample article{border-top:1px solid #406078;padding-top:22px}
+#sample mark{padding:2px 4px;white-space:nowrap}
+#cost .row{flex-wrap:wrap;gap:16px}
+.split>*,.grid>*{min-width:0}
+input,select,textarea{border-color:#738495}
+input[aria-invalid=true]{border-color:#a01a28}
+#total.error{color:#941529;font-size:16px;letter-spacing:0;white-space:normal}
+#rate{font-size:16px;padding-inline:10px}
+#rateText{display:none}
+summary{line-height:1.35}
+summary:hover{color:var(--a)}
+dialog{max-height:90dvh;overscroll-behavior:contain}
+body:has(dialog[open]){overflow:hidden}
+dialog a{overflow-wrap:anywhere}
+dialog .row h3{flex:1}
+@media(max-width:1100px){
+ .actions{gap:10px}.label{font-size:11px}
+ #cost .row{align-items:flex-start;flex-direction:column}
+ #estimate{width:100%}
+}
+@media(max-width:950px){
+ nav.open{gap:4px;padding:12px 20px;max-height:calc(100dvh - 90px);overflow:auto;border:1px solid var(--l)}
+ nav.open a+a{border-top:1px solid var(--l)}
+ h1{font-size:5.7vw}.hero{padding-block:52px}
+ .art{right:-4%}.two{left:0}
+ #rateText:not(:empty){display:block;color:#405772;margin-top:8px;font-size:14px}
+}
+@media(max-width:720px){
+ header .outline{min-height:44px;font-size:12px}
+ h1{font-size:min(10.6vw,63px)}
+ .hero{padding:36px 0 20px}
+ .actions{gap:6px}.actions a:first-child{width:min(100%,335px)}
+ .actions a:last-child{justify-content:center;width:min(100%,335px)}
+ .art{width:min(108%,490px);right:auto;margin:10px 0 34px max(-4%, calc(50% - 245px))}
+ .switch{bottom:-7%;right:5%}
+ .two{left:4%}.one{right:6%}
+ .tag{font-size:11px;line-height:1.5}
+ .grid p,section p{font-size:16px}
+ h2{font-size:clamp(29px,8.5vw,41px)}
+ .paper small{letter-spacing:.07em}
+ #cost .row{gap:18px}
+ #contact .btn{width:100%}
+ footer{gap:10px;font-size:14px}
+ #sample br,#work br{display:none}
+}
+@media(min-width:355px){#rateText:not(:empty){display:none}}
+@media(max-width:360px){
+ .wrap{width:91%}.btn{gap:10px}.paper{padding:16px}
+ .paper .row{font-size:13px}.paper strong{font-size:16px}
+ .tag{letter-spacing:.03em}.label{font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){.btn:hover,.btn:active:not(:disabled){transform:none}}
+.btn:not(.outline){background:#D6A569;color:#060B17}
+.btn:not(.outline):hover{background:#F0C893;color:#060B17}
+.light .btn:disabled{background:#405772;color:white}
+.outline{border-color:#9B8266;color:#FEFDF5}
+.tag,small{color:#DBAE76}
+.light .tag,#ask{color:#764816}
+.paper small{color:#35485c}
+mark{color:#FEFDF5;background:#21405A}
+#sample article,.grid article{border-color:#49637C}
+.switch{border-color:#506680}
+
+:root{--ease-out:cubic-bezier(.23,1,.32,1);--gold:#D6A569}
+html{scrollbar-gutter:stable}
+h1{letter-spacing:-.046em}
+h2{letter-spacing:-.04em}
+h3{line-height:1.18}
+.copy p{line-height:1.58}
+.btn{line-height:1.25}
+.btn i{line-height:1}
+#total{display:inline-block}
+.switch button{padding-inline:10px}
+#pause{font:16px/1 Arial}
+#ask,#copy{text-align:left}
+dialog{border-color:#506680;border-radius:12px;box-shadow:0 24px 70px #03091377}
+dialog .close{border-radius:50%}
+dialog p a{color:#E4B780}
+dialog textarea:focus-visible,input:focus-visible,select:focus-visible{outline-offset:2px}
+summary{display:flex;align-items:center;justify-content:space-between;gap:18px;list-style:none;padding-block:20px;min-height:60px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";flex:none;width:9px;height:9px;border:solid var(--gold);border-width:0 2px 2px 0;transform:rotate(45deg);margin:0 6px 5px}
+details[open] summary:after{transform:rotate(225deg)}
+details{padding:0}
+details p{margin:0;padding:0 24px 22px 0}
+#sample .split article{display:grid;grid-template-rows:auto auto 1fr}
+@supports(grid-template-rows:subgrid){
+ @media(min-width:721px){#sample .split{row-gap:0}#sample .split article{grid-row:span 3;grid-template-rows:subgrid}}
+}
+@media(max-width:950px){
+ nav.open{transform-origin:top right;border-radius:10px;box-shadow:0 18px 36px #03091366}
+}
+@media(hover:hover) and (pointer:fine){
+ .close:hover,.switch button[aria-pressed=false]:hover,#pause:hover{background:#ffffff14}
+}
+@media(prefers-reduced-motion:no-preference){
+ .btn,button,summary,nav a{transition:transform 160ms var(--ease-out),color 160ms ease,background-color 160ms ease}
+ button:active:enabled,.btn:active:not(:disabled){transform:scale(.97)}
+ summary:after,.btn i{transition:transform 180ms var(--ease-out)}
+ @media(hover:hover) and (pointer:fine){
+  .btn:hover i{transform:translate(2px,-2px)}
+  .actions .btn:hover i{transform:translateY(3px)}
+ }
+ .lines{animation:light-on 240ms var(--ease-out)}
+ @keyframes light-on{from{opacity:.55}to{opacity:1}}
+ @keyframes arrive{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+ details[open] p{animation:arrive 180ms var(--ease-out)}
+ dialog{opacity:0;transform:translateY(6px) scale(.975);transition:opacity 130ms,transform 130ms var(--ease-out),display 130ms allow-discrete,overlay 130ms allow-discrete}
+ dialog[open]{opacity:1;transform:none;transition-duration:200ms}
+ dialog::backdrop{opacity:0;transition:opacity 150ms,display 150ms allow-discrete,overlay 150ms allow-discrete}
+ dialog[open]::backdrop{opacity:1}
+ @media(max-width:950px){
+  nav{opacity:0;transform:scale(.975);transition:opacity 120ms,transform 120ms var(--ease-out)}
+  nav:not(.open){position:absolute;inset:100% 0 auto;pointer-events:none}
+  nav.open{opacity:1;transform:none;transition-duration:180ms}
+ }
+ @starting-style{
+  dialog[open]{opacity:0;transform:translateY(6px) scale(.975)}
+  dialog[open]::backdrop{opacity:0}
+  @media(max-width:950px){nav.open{opacity:0;transform:scale(.975)}}
+ }
+}
+
+.wrap{width:min(92%,1440px)}
+header{height:clamp(72px,5.7vw,88px)}
+.logo{letter-spacing:.24em}
+.logo svg{fill:#e2af62}
+header .outline{border-color:#e4c599}
+.hero{min-height:0;padding:clamp(52px,4.4vw,82px) 0}
+h1{font-size:clamp(42px,4.87vw,76px);font-weight:700;letter-spacing:-.055em;line-height:.99;margin:24px 0}
+.copy{width:48%}
+.copy p{max-width:100%;font-size:clamp(16px,1.4vw,22px);line-height:1.42;color:#d4dbe4}
+.copy .trial{font-size:14px;color:#b8c2d0;margin-top:14px}
+.tag{color:#ebc795;letter-spacing:.13em}
+.actions{gap:2vw;margin-top:30px;font-size:clamp(15px,1.24vw,19px)}
+.btn:not(.outline){background:linear-gradient(165deg,#ffe6b4,#dbad70 78%);border-radius:11px;font-size:clamp(16px,1.24vw,19px);padding:18px 22px;gap:14px}
+.btn:not(.outline):hover{background:#ffe0ac}
+.art{width:min(49%,660px);right:0}
+.label{font-size:clamp(12px,1vw,16px);text-transform:none;background:#060b17c9}
+.one{right:7%}
+.switch{right:1%;bottom:4%;border:0;background:#060b17b3}
+.switch [aria-pressed=true]{color:#ffcf87;background:none;box-shadow:inset 0 -2px #e4b780}
+.audit{background:#f8f5ef;color:#14171c}
+.auditTop{display:grid;grid-template-columns:31fr 42fr 27fr;gap:3%;align-items:center}
+#protocol{padding:clamp(40px,4vw,66px) 0}
+.audit h2{margin-bottom:0;font-weight:bold;letter-spacing:-.055em;font-size:min(3.75vw,57px)}
+.audit .tag:before{display:none}
+figure{margin:0}figure svg{width:100%;display:block}
+figcaption,caption{color:#4b5057;text-align:left;font-size:14px;margin:0 0 12px}
+table{border-collapse:collapse;font-size:clamp(15px,1.2vw,20px)}
+th,td{text-align:left;padding:.8em;border:1px solid #767674;font-weight:400}
+.audit mark{background:#ffda94;color:#14171c;padding:2px 6px;border-radius:4px;white-space:nowrap}
+.result{border-top:1px solid #bcbab5;margin-top:38px;padding-top:38px}
+.result h3{margin:14px 0;font-size:clamp(23px,2vw,32px)}
+.paper{background:transparent;border-left:2px solid #bc8648;border-radius:0;padding:6px 0 6px 30px}
+#download{background:#101a27;color:white}
+#download:hover{background:#30455c}
+#work h2,#sample h2,#cost h2,#contact h2{font-weight:600;letter-spacing:-.05em}
+@media(min-width:951px){.actions{flex-direction:row;align-items:center}.actions .btn{padding-inline:1.35vw}.hero{min-height:min(42vw,630px)}}
+@media(max-width:950px){.actions{gap:6px}.auditTop{grid-template-columns:1.35fr 1fr;gap:20px}.auditTop>div{grid-column:1/-1}.audit h2{font-size:35px}.audit h2 br{display:none}.audit h2 br:after{content:" "}.logo{letter-spacing:.14em}.trial{max-width:320px}.copy{width:49%}h1{font-size:5.25vw}}
+@media(max-width:720px){.wrap{width:89%}header{width:104%;margin-left:-2%}.hero{padding:38px 0 18px}.copy{width:100%}h1{font-size:min(10.3vw,60px);margin:19px 0}.art{width:min(106%,490px);margin:4px 0 32px max(-3%,calc(50% - 245px))}.switch{bottom:-7%;right:3%}.actions{margin-top:22px;align-items:stretch}.actions .btn,.actions a:last-child{width:100%}.copy .trial{font-size:13px;margin:6px auto 0;text-align:center;max-width:290px}.auditTop{display:flex;flex-direction:column;align-items:stretch;gap:24px}.audit h2 br{display:block}.tag{letter-spacing:.07em}.paper{padding-left:16px}.label{font-size:11px}.logo{letter-spacing:.095em}.result{margin-top:28px;padding-top:26px}}
+@media(max-width:360px){header .outline{padding-inline:6px;font-size:11px}.tag{letter-spacing:0}}
+@media(min-width:1101px){nav,header .outline{font-size:clamp(16px,1.22vw,19px)}.logo{font-size:clamp(24px,1.95vw,30px)}.tag{font-size:14px}.actions{font-size:clamp(17px,1.4vw,21px)}.actions .btn:not(.outline){font-size:clamp(18px,1.43vw,22px);padding-inline:1.55vw}.copy .trial{font-size:15px}.copy p:not(.trial){font-size:clamp(18px,1.47vw,23px)}}
+
+.wrap{width:min(90%,1360px)}
+.hero{display:grid;grid-template-columns:1.04fr 1fr;gap:6%;padding:clamp(54px,6vw,92px) 0}
+.hero:before{inset:-10% -30% -10% 27%;background:radial-gradient(ellipse,#243f5b,transparent 68%)}
+.copy{width:auto;min-width:0}
+.copy h1{font-size:clamp(40px,4.52vw,71px);line-height:1.055;letter-spacing:-.05em;text-wrap:balance}
+.copy em{color:#f3cd95;display:block}
+.copy p:not(.trial){font-size:clamp(17px,1.27vw,20px);line-height:1.54;max-width:52ch}
+.actions{flex-wrap:wrap;gap:12px 22px}
+.actions .btn:not(.outline),.btn:not(.outline){font-size:16px;line-height:1.28;padding:17px 20px;gap:12px}
+.actions a:last-child{font-size:16px}
+.copy .trial{font-size:14px;max-width:48ch;line-height:1.5}
+.proof{position:relative;min-width:0;container-type:inline-size}
+.sheet{padding:5.5% 6%;border-radius:5px;color:#15243a;box-shadow:0 12px 40px #02091342}
+.original{width:88%;background:#c9d6e5;padding-bottom:13%}
+.translated{width:91%;margin:-8% 0 0 auto;background:#fffdf6;position:relative;min-height:53cqw}
+.folio,.exampleNav{display:flex;justify-content:space-between;align-items:center}
+.folio{font:600 clamp(11px,2.1cqw,14px) monospace;text-transform:uppercase;letter-spacing:.11em;border-bottom:1px solid #14294538;padding-bottom:3%;color:#304765}
+.translated .folio{color:#895518}
+.sheet h3{margin:4% 0 2%;font-size:clamp(18px,4.2cqw,27px);font-weight:bold;line-height:1.16}
+.sheet p{font-size:clamp(14px,2.94cqw,18px);color:#243449;line-height:1.42}
+.sheet b{font:600 .88em monospace;background:#ffe0a2;padding:1px 3px;white-space:nowrap;color:#312511}
+.sheet table{width:100%;margin-top:5%;font-size:clamp(12px,2.6cqw,16px);font-variant-numeric:tabular-nums}
+.sheet th,.sheet td{border-color:#c3c6c6;padding:.45em .6em}
+.sheet th{background:#edf0ef;font-weight:bold}
+.arrow{position:absolute;top:calc(50% - 13cqw);left:3%;width:11cqw;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:#f0c687;color:#091422;font-size:6cqw;box-shadow:0 3px 14px #0002}
+.exampleNav{justify-content:center;gap:18px;margin-top:12px;font-size:14px;color:#d4dfeb}
+.exampleNav button{font-size:23px;width:44px;height:44px}
+.offer{position:relative;background:#faf7ef;color:#0a192d}
+.offer .tag,.offer small{color:#79501e}
+.offer h2,.audit h2{font-size:clamp(31px,3.8vw,56px);font-weight:600;max-width:25ch;line-height:1.09;text-wrap:pretty}
+.offer p{color:#40516a}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:4vw;margin-bottom:32px}
+.steps article{border-top:1px solid #b4b8bc;padding-top:22px}
+.steps h3{font-weight:bold;margin:13px 0}
+.offer .btn:not(.outline){background:#11263d;color:white}
+.offer .btn:hover{background:#274664}
+.audit{background:#ecece7}
+#cost .btn:disabled{background:#485a66;color:white}
+#contact .btn{max-width:100%}
+@media(min-width:951px) and (max-width:1160px){.actions{flex-direction:column;align-items:start;gap:4px}}
+@media(max-width:950px){.hero{gap:4%;grid-template-columns:1fr 1fr}.copy h1{font-size:4.62vw}.actions{gap:4px}.copy p:not(.trial){font-size:16px}.sheet h3{font-size:18px}.tag{letter-spacing:.06em}.steps h3{font-size:20px}}
+@media(max-width:760px){.hero{display:flex;flex-direction:column;align-items:stretch;gap:34px;padding:38px 0 22px}.copy h1{font-size:clamp(30px,8.85vw,51px);text-wrap:initial;margin:18px 0}.copy .trial{margin:6px auto;text-align:center}.actions .btn,.actions a:last-child{width:100%}.actions .btn:not(.outline){padding:16px 9px;font-size:15px;gap:6px}.proof{max-width:500px;margin:auto;width:100%}.steps{grid-template-columns:1fr;gap:24px}.offer section{padding-block:46px}.sheet h3{font-size:clamp(17px,5cqw,22px)}.arrow{left:1%}.tag{font-size:11px}}
+@media(max-width:360px){.actions i{display:none}.actions .btn:not(.outline){font-size:14px}.sheet td,.sheet th{padding:.35em}.copy h1{font-size:8.8vw}}
+ 
+.wave{mask-image:linear-gradient(90deg,transparent 30%,black 42%);position:absolute;width:135%;max-width:none;left:1%;top:50%;transform:translateY(-46%);pointer-events:none;filter:drop-shadow(0 0 12px #579de8)}
+.hero{padding-block:clamp(36px,4vw,70px)}
+.copy{position:relative}
+.copy em{background:linear-gradient(112deg,#f8c47e,#fff4d7 45%,#daa05c);background-clip:text;color:transparent}
+.actions .btn:not(.outline){background:linear-gradient(125deg,#f9c880,#ffe6bc 44%,#e0a961);box-shadow:inset 0 1px 2px #fff9,0 6px 30px #f4ba6220;color:#101520}
+.sheet{padding:4% 5%;border-radius:20px;position:relative;border:1px solid #e6f4ff85}
+.sheet h3{margin:3% 0 1%}.sheet table{margin-top:3%}.sheet td,.sheet th{padding:.32em .6em}
+.original{background:radial-gradient(ellipse at var(--x,10%) 0%,#a1dfff36,transparent 58%),linear-gradient(120deg,#1d3d5fcf,#09192fc7);backdrop-filter:blur(19px) saturate(155%);color:white;box-shadow:inset 0 2px 3px #fff4,0 15px 40px #02091560;padding-bottom:7%}
+.original :is(p,.folio,th,td){color:#e2f2ff;border-color:#accfff45}.original th,.original b{background:#a6d9ff25;color:#caf1ff}
+.translated{margin-top:-3%;min-height:0;background:linear-gradient(120deg,#fffefa,#f1f5faef);backdrop-filter:blur(20px);box-shadow:0 20px 60px #01061375,inset 0 1px 4px white}
+.translated:before{content:'↓';position:absolute;top:-.8em;left:-.82em;border-radius:100%;display:grid;place-items:center;width:1.75em;height:1.75em;font:500 clamp(20px,5cqw,30px) Arial;background:linear-gradient(140deg,#fff7de,#efb65e);box-shadow:inset 1px 2px 3px white,0 5px 15px #10172835}
+.exampleNav{width:fit-content;margin:19px auto 0;border-radius:40px;padding:2px;background:#23395196;border:1px solid #ffffff36;backdrop-filter:blur(20px)}
+.exampleNav button{border-radius:50%;transition:background .18s}.exampleNav button:hover{background:#ffffff24}
+@media(prefers-reduced-motion:no-preference){
+.wave{animation:drift 4s ease-out both}
+@keyframes drift{from{transform:translate(-3%,-41%) rotate(-5deg);opacity:0}}
+.original{animation:rise .65s cubic-bezier(.22,1,.36,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+.scan .translated:after{content:'';position:absolute;inset:0;border-radius:inherit;background:linear-gradient(180deg,transparent 35%,#7bcfff66 49%,#fff 50%,#e6f3ff 51%);background-size:100% 220%;animation:scan .8s cubic-bezier(.35,0,.2,1) forwards;pointer-events:none}
+@keyframes scan{from{background-position:0 100%}to{background-position:0 0;opacity:0}}
+.proof{transition:transform .28s ease-out;transform:perspective(1100px) rotateY(var(--ry,0deg)) rotateX(var(--rx,0deg))}
+}
+@media(max-width:760px){.wave{mask-image:linear-gradient(transparent 25%,black 55%);width:260%;left:-83%;top:71%}.hero{padding-block:32px}.sheet{border-radius:15px}}
+@media(forced-colors:active){.copy em{color:CanvasText}}
+#total.individual{font-size:clamp(23px,3vw,32px);letter-spacing:-.03em}
+#modal label{margin-bottom:0}
+#modal textarea{margin-top:12px}
+footer{flex-wrap:wrap}.legal a{text-decoration:underline}#nextFD[aria-disabled=true]{opacity:.55}dialog .legal{margin:16px 0}
+/* Existing FormDesigner, in the UNIUMM dialog. */
+#modal{width:min(94vw,920px);max-width:920px;max-height:92dvh;padding:0;overflow:hidden;background:#101A27;border:0;border-radius:16px;box-shadow:0 25px 85px #03091399}
+#modal[open]{display:flex;flex-direction:column}
+#modal .lead-dialog-head{height:auto;min-height:0;width:100%;margin:0;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:20px 26px;background:#17283b;border-bottom:1px solid #354c63;flex:none}
+#modal .lead-brand{font-size:11px;letter-spacing:.18em;color:#e4b780;font-weight:700}
+#modal h3{margin:5px 0 0;font-size:26px;line-height:1.15;letter-spacing:-.03em}
+#modal .close{flex:none;width:44px;height:44px;display:grid;place-items:center;background:transparent;color:#fff;border:1px solid #678099;cursor:pointer;font-size:28px;line-height:1;padding:0}
+#modal .close:hover{background:#30445a}
+.lead-dialog-body{min-height:0;overflow:auto;overscroll-behavior:contain;display:grid;grid-template-columns: minmax(0,270px) minmax(0,1fr);align-items:start;gap:20px;padding:20px}
+.lead-brief{min-width:0;padding:10px 4px 0}
+#modal .lead-brief select{font-size:15px;line-height:1.25;padding:12px 9px;width:100%;margin-top:8px;color:#0a1c30;background:#fff}
+#modal .lead-summary{font-size:17px;font-weight:650;line-height:1.4;margin:20px 0 14px;color:#f5d6a8}
+#modal .lead-note{font-size:14px;color:#c5d3e2;line-height:1.5;margin:0 0 14px}
+#modal .lead-legal{font-size:12px;line-height:1.5;margin:20px 0 0;color:#c5d3e2}
+.lead-form-shell{position:relative;background:#fff;border-radius:10px;overflow:hidden;min-width:0;color:#18324b}
+.lead-form-shell[hidden]{display:none}
+#leadFrame{display:block;width:100%;height:678px;border:0;background:#fff}
+#modal .lead-loading{position:absolute;inset:0 auto auto 0;width:100%;padding:20px;margin:0;background:#fff;color:#405772;z-index:1}
+#modal .lead-loading[hidden]{display:none}
+.lead-fallback{padding:9px 14px 14px;text-align:center;font-size:12px;line-height:1.5;color:#405772}
+#modal .lead-fallback a{color:#245b79;text-decoration:underline;text-underline-offset:2px}
+#modal :focus-visible{outline:2px solid #E4B780;outline-offset:3px}
+@media(max-width:720px){
+ #modal{width:calc(100% - 16px);max-height:calc(100dvh - 20px);border-radius:13px}
+ #modal .lead-dialog-head{padding:13px 15px}
+ #modal h3{font-size:22px}
+ .lead-dialog-body{grid-template-columns:minmax(0,1fr);gap:10px;padding:10px}
+ .lead-brief{padding:2px 3px 4px}
+ #modal .lead-brief select{padding:9px 8px;font-size:16px}
+ #modal .lead-summary{font-size:14px;margin:10px 0 6px}
+ #modal .lead-note{font-size:13px;margin:0}
+ #modal .lead-legal{margin:8px 0 0;font-size:12px}
+ #leadFrame{height:740px}
+ .lead-fallback{padding:8px 12px 12px}
+}
+</style>
+<main><div class="wrap"><header><a class="logo" href="#"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-25 -25 50 50" fill="url(#metal)"><defs><linearGradient id="metal" x2="1" y2="1"><stop stop-color="#6AADD2"/><stop offset=".42" stop-color="#FEFDF5"/><stop offset=".68" stop-color="#C0905C"/><stop offset="1" stop-color="#FFE0A9"/></linearGradient></defs><path transform="rotate(0)" d="M-4 -3 C-1 -19 19 -21 24 0 C17 -11 4 -13 -4 -3Z"/><path transform="rotate(45)" d="M-4 -3 C-1 -19 19 -21 24 0 C17 -11 4 -13 -4 -3Z"/><path transform="rotate(90)" d="M-4 -3 C-1 -19 19 -21 24 0 C17 -11 4 -13 -4 -3Z"/><path transform="rotate(135)" d="M-4 -3 C-1 -19 19 -21 24 0 C17 -11 4 -13 -4 -3Z"/><path transform="rotate(180)" d="M-4 -3 C-1 -19 19 -21 24 0 C17 -11 4 -13 -4 -3Z"/><path transform="rotate(225)" d="M-4 -3 C-1 -19 19 -21 24 0 C17 -11 4 -13 -4 -3Z"/><path transform="rotate(270)" d="M-4 -3 C-1 -19 19 -21 24 0 C17 -11 4 -13 -4 -3Z"/><path transform="rotate(315)" d="M-4 -3 C-1 -19 19 -21 24 0 C17 -11 4 -13 -4 -3Z"/></svg>UNIUMM</a><nav id="nav"><a href="#sample">Пример перевода</a><a href="#work">Услуги</a><a href="#cost">Стоимость</a><a href="#contact">Вопросы</a></nav><button class="btn outline" data-open>Обсудить проект <i>↗</i></button><button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Меню">☰</button></header><div class="hero">
+<svg class="wave" aria-hidden="true" viewBox="0 0 1450 800" fill="none" stroke="url(#flux)"><defs><linearGradient id="flux"><stop stop-color="#65bfff" stop-opacity="0"/><stop offset=".36" stop-color="#80cfff"/><stop offset=".5" stop-color="#fff5d8"/><stop offset=".74" stop-color="#428ce3"/><stop offset=".9" stop-color="#ffce88"/><stop offset="1" stop-color="#fff"/></linearGradient></defs><path d="M-70 550 C350 620 470 70 820 300 S1120 750 1570 40" stroke-width="3" opacity="0.67"/><path d="M-70 552 C350 614 470 81 820 302 S1120 736 1570 46" stroke-width="1" opacity="0.12"/><path d="M-70 554 C350 608 470 92 820 304 S1120 722 1570 52" stroke-width="1" opacity="0.12"/><path d="M-70 556 C350 602 470 103 820 306 S1120 708 1570 58" stroke-width="1" opacity="0.12"/><path d="M-70 558 C350 596 470 114 820 308 S1120 694 1570 64" stroke-width="1" opacity="0.12"/><path d="M-70 560 C350 590 470 125 820 310 S1120 680 1570 70" stroke-width="1" opacity="0.12"/><path d="M-70 562 C350 584 470 136 820 312 S1120 666 1570 76" stroke-width="1" opacity="0.12"/><path d="M-70 564 C350 578 470 147 820 314 S1120 652 1570 82" stroke-width="1" opacity="0.12"/><path d="M-70 566 C350 572 470 158 820 316 S1120 638 1570 88" stroke-width="1" opacity="0.12"/><path d="M-70 568 C350 566 470 169 820 318 S1120 624 1570 94" stroke-width="1" opacity="0.12"/><path d="M-70 570 C350 560 470 180 820 320 S1120 610 1570 100" stroke-width="1" opacity="0.12"/><path d="M-70 572 C350 554 470 191 820 322 S1120 596 1570 106" stroke-width="1" opacity="0.12"/><path d="M-70 574 C350 548 470 202 820 324 S1120 582 1570 112" stroke-width="3" opacity="0.67"/><path d="M-70 576 C350 542 470 213 820 326 S1120 568 1570 118" stroke-width="1" opacity="0.12"/><path d="M-70 578 C350 536 470 224 820 328 S1120 554 1570 124" stroke-width="1" opacity="0.12"/><path d="M-70 580 C350 530 470 235 820 330 S1120 540 1570 130" stroke-width="1" opacity="0.12"/><path d="M-70 582 C350 524 470 246 820 332 S1120 526 1570 136" stroke-width="1" opacity="0.12"/><path d="M-70 584 C350 518 470 257 820 334 S1120 512 1570 142" stroke-width="1" opacity="0.12"/><path d="M-70 586 C350 512 470 268 820 336 S1120 498 1570 148" stroke-width="1" opacity="0.12"/><path d="M-70 588 C350 506 470 279 820 338 S1120 484 1570 154" stroke-width="1" opacity="0.12"/><path d="M-70 590 C350 500 470 290 820 340 S1120 470 1570 160" stroke-width="1" opacity="0.12"/><path d="M-70 592 C350 494 470 301 820 342 S1120 456 1570 166" stroke-width="1" opacity="0.12"/><path d="M-70 594 C350 488 470 312 820 344 S1120 442 1570 172" stroke-width="1" opacity="0.12"/><path d="M-70 596 C350 482 470 323 820 346 S1120 428 1570 178" stroke-width="1" opacity="0.12"/><path d="M-70 598 C350 476 470 334 820 348 S1120 414 1570 184" stroke-width="3" opacity="0.67"/><path d="M-70 600 C350 470 470 345 820 350 S1120 400 1570 190" stroke-width="1" opacity="0.12"/><path d="M-70 602 C350 464 470 356 820 352 S1120 386 1570 196" stroke-width="1" opacity="0.12"/><path d="M-70 604 C350 458 470 367 820 354 S1120 372 1570 202" stroke-width="1" opacity="0.12"/><path d="M-70 606 C350 452 470 378 820 356 S1120 358 1570 208" stroke-width="1" opacity="0.12"/><path d="M-70 608 C350 446 470 389 820 358 S1120 344 1570 214" stroke-width="1" opacity="0.12"/><path d="M-70 610 C350 440 470 400 820 360 S1120 330 1570 220" stroke-width="1" opacity="0.12"/><path d="M-70 612 C350 434 470 411 820 362 S1120 316 1570 226" stroke-width="1" opacity="0.12"/><path d="M-70 614 C350 428 470 422 820 364 S1120 302 1570 232" stroke-width="1" opacity="0.12"/><path d="M-70 616 C350 422 470 433 820 366 S1120 288 1570 238" stroke-width="1" opacity="0.12"/><path d="M-70 618 C350 416 470 444 820 368 S1120 274 1570 244" stroke-width="1" opacity="0.12"/><path d="M-70 620 C350 410 470 455 820 370 S1120 260 1570 250" stroke-width="1" opacity="0.12"/><path d="M-70 622 C350 404 470 466 820 372 S1120 246 1570 256" stroke-width="3" opacity="0.67"/><path d="M-70 624 C350 398 470 477 820 374 S1120 232 1570 262" stroke-width="1" opacity="0.12"/></svg><div class="copy">
+<div class="tag">Бюро технических переводов</div>
+<h1>Переводим техническую документацию <em>на русский язык</em></h1>
+<p>Переводим руководства по эксплуатации, паспорта оборудования и спецификации с английского и китайского. Сохраняем структуру документа, таблицы и схемы. Согласуем с вами ключевые термины.</p>
+<div class="actions"><button class="btn" data-open>Получить бесплатный пробный перевод <i>↗</i></button><a href="#cost">Узнать цену ↓</a></div>
+<p class="trial">1–2 страницы в Word бесплатно. До 1 рабочего дня после согласования фрагмента (EN → RU и ZH → RU).</p>
+</div>
+<div class="proof" id="sample" aria-label="Учебные примеры перевода с английского" role="group">
+<div class="sheet original" lang="en"><div class="folio"><span lang="ru">EN &nbsp; / &nbsp; Оригинал</span><span>04.2</span></div>
+<h3>Tool offset table</h3><p>Open <b>TOOL OFFSET</b>. The X and Z columns show the tool offsets in mm.</p><table><thead><tr><th>Tool</th><th>X. mm</th><th>Z. mm</th></tr></thead><tbody><tr><td>T01</td><td>0.025</td><td>−0.100</td></tr><tr><td>T02</td><td>0.000</td><td>0.015</td></tr></tbody></table></div>
+<div class="sheet translated"><div class="folio"><span>RU &nbsp; / &nbsp; Перевод</span><span>04.2</span></div>
+<h3>Таблица коррекций инструмента</h3><p>Откройте <b>TOOL OFFSET</b>. В столбцах X и Z указаны значения коррекций инструмента в мм.</p>
+<table><thead><tr><th>Инструмент</th><th>X, мм</th><th>Z, мм</th></tr></thead><tbody><tr><td>T01</td><td>0,025</td><td>−0,100</td></tr><tr><td>T02</td><td>0,000</td><td>0,015</td></tr></tbody></table>
+</div>
+
+<div class="exampleNav"><button id="back" aria-label="Предыдущий пример">←</button><span aria-live="polite" id="page">Пример 1 из 2</span><button id="forward" aria-label="Следующий пример">→</button></div>
+</div></div></div>
+<div class="offer"><section class="wrap"><div class="tag">Бесплатный пробный перевод</div>
+<h2>Сначала проверьте нас на своей инструкции</h2>
+<div class="steps"><article><small>01</small><h3>Выберите фрагмент</h3><p>Возьмите 1–2 страницы на английском или китайском с таблицей или сложными терминами. Удалите данные клиента и серийные номера.</p></article>
+<article><small>02</small><h3>Отправьте запрос</h3><p>Укажите контактные данные, язык, модель оборудования и срок. Согласуем, как передать обезличенный DOCX до 15 000 знаков; для китайского предварительно оценим фрагмент.</p></article>
+<article><small>03</small><h3>Оцените результат</h3><p>Получите перевод в Word, мини-словарь и один раунд правок. Решение о полном заказе примете после проверки.</p></article></div>
+<button data-open class="btn">Запросить бесплатный перевод ↗</button></section></div>
+<div class="light audit"><section id="protocol" class="wrap">
+<div class="tag">Дополнительная услуга · Аудит оригинала</div>
+<h2>Что делать, если инструкция противоречит сама себе?</h2><div class="split result"><div><div class="tag">Учебный пример · Привод конвейера</div>
+<h3>Какой диаметр верный?</h3><p>В таблице для вала 04 указано 25 мм, на чертеже той же поверхности указано 30&nbsp;мм. При буквальном переводе оба значения попадут в русскую инструкцию.</p>
+<p>Мы фиксируем оба размера и страницы в протоколе. Вы отправляете готовый вопрос производителю. После его ответа согласуем с вами исправление.</p>
+<a class="btn outline" href="UNIUMM_protocol.pdf" download="UNIUMM_protocol.pdf" id="download">Скачать протокол · PDF ↓</a></div>
+<article class="paper"><small>Из протокола расхождений</small><h3>Вопрос производителю</h3><p lang="en" id="question">Table 3 on page 12 specifies a diameter of 25 mm for shaft 04, while drawing 7 on page 18 shows 30 mm. Please confirm the correct diameter and provide a revised document.</p><button aria-live="polite" id="ask">Скопировать вопрос ↗</button></article></div></section></div><div class="wrap"><section id="work"><div class="tag">Услуги</div><h2>Что вы получите</h2><div class="grid"><article><h3>Технический перевод</h3><p>Руководство или спецификация с английского или китайского на русском в редактируемом Word. Сохраняем коды ошибок, единицы измерения, допуски и надписи на панели оборудования.</p></article><article><h3>Перевод с вёрсткой</h3><p>К Word добавляем PDF. Восстанавливаем структуру разделов и таблиц, связываем подписи с иллюстрациями, чтобы нужную операцию было легко найти.</p></article><article><h3>Перевод, вёрстка и аудит</h3><p>Дополнительно сверяем данные в оригинале. Передаём протокол расхождений с вопросами заводу. Если расхождений нет, указываем объём проверки.</p></article></div></section></div>
+<div class="light"><section id="cost" class="wrap split"><div><div class="tag">Предварительная оценка</div><h2>Стоимость перевода</h2><p>Для EN → RU одна расчётная страница включает 1&nbsp;800 знаков исходного текста с пробелами. Минимальный заказ для EN → RU составляет 2&nbsp;900&nbsp;₽. Стоимость и срок ZH → RU согласуем индивидуально после оценки документа.</p><p class="note">Пробный фрагмент бесплатный. Сканы, сложные схемы и формулы оценим отдельно после просмотра файла.</p></div><div><label>Язык оригинала<select id="sourceLang"><option value="en">Английский → русский (EN → RU)</option><option value="zh">Китайский → русский (ZH → RU)</option></select></label><label><span id="countLabel">Знаков с пробелами</span><input id="count" inputmode="numeric" aria-describedby="total" required type="number" min="1" max="99999999" value="36000"></label><label>Состав работ<select id="rate"><option value="199">Перевод · 199 ₽/стр.</option><option value="249" selected>Перевод с вёрсткой · 249 ₽/стр.</option><option value="299">С вёрсткой и аудитом · 299 ₽/стр.</option></select><span id="rateText" aria-hidden="true"></span></label><div class="row"><output for="sourceLang count rate" id="total" aria-live="polite"></output><button class="btn" id="estimate" data-open>Запросить смету ↗</button></div></div></section></div>
+<div class="wrap"><section class="split" id="contact"><div><div class="tag">Вопросы и ответы</div><h2>Проверьте перевод на своём документе</h2><p>Бесплатный пробный перевод с английского или китайского до 1 рабочего дня после согласования фрагмента. Без предоплаты и обязательств.</p><button class="btn" data-open>Запросить бесплатный перевод <i>↗</i></button></div><div><details open><summary>Какой фрагмент выбрать?</summary><p>Подойдёт обезличенный DOCX на английском или китайском — 1–2 страницы с типовой таблицей, до 15&nbsp;000 знаков. Возможность и срок перевода китайского фрагмента подтвердим после просмотра. Удалите контакты, серийные номера и закрытые данные.</p></details><details><summary>Что входит в образец?</summary><p>Русский текст в Word, простые таблицы, мини-словарь и один раунд правок. При наличии спорных мест приложим вопросы производителю.</p></details><details><summary>Как вы используете ИИ?</summary><p>ИИ помогает подготовить черновик перевода. До начала работы согласуем способ обработки файла и объём ручной сверки. Вопросы по спорным размерам адресуем производителю.</p></details><details><summary>Как согласуем полный заказ?</summary><p>Уточним язык, модель, объём, оформление и допустимый способ обработки файлов. Для китайского перевода отдельно согласуем стоимость, срок и объём проверки после оценки текста. Согласуем условия до начала работ.</p></details></div></section><footer><span>info@uniumm.ru</span><span class="legal"><a href="privacy.html" target="_blank" rel="noopener">Политика обработки ПДн</a> · <a href="consent.html" target="_blank" rel="noopener">Согласие на обработку ПДн</a></span><a class="logo" href="#">UNIUMM</a><a href="#">Наверх ↑</a></footer></div></main>
+<dialog id="modal" aria-labelledby="modalTitle">
+  <header class="lead-dialog-head"><div><span class="lead-brand">UNIUMM</span><h3 id="modalTitle">Заявка на перевод</h3></div><button class="close" type="button" aria-label="Закрыть" onclick="modal.close()">×</button></header>
+  <div class="lead-dialog-body">
+    <aside class="lead-brief">
+      <label for="draftLang">Язык оригинала<select id="draftLang"><option value="en">Английский → русский (EN → RU)</option><option value="zh">Китайский → русский (ZH → RU)</option></select></label>
+      <p class="lead-summary" id="requestSummary" aria-live="polite"></p>
+      <p class="lead-note" id="leadNote">Расскажите о задаче. Свяжемся с вами и согласуем дальнейшие шаги.</p>
+      <p class="legal lead-legal"><a href="privacy.html" target="_blank" rel="noopener">Политика обработки ПДн</a> · <a href="consent.html" target="_blank" rel="noopener">Согласие на обработку ПДн</a></p>
+    </aside>
+    <div class="lead-form-shell" id="leadFormShell">
+      <p class="lead-loading" id="leadLoading" role="status">Загружаем форму…</p>
+      <iframe id="leadFrame" title="Контактные данные для заявки UNIUMM" src="about:blank" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <div class="lead-fallback"><span>Не загрузилась форма?</span> <a id="nextFD" target="_blank" rel="noopener noreferrer">Открыть отдельно ↗</a></div>
+    </div>
+  </div>
+</dialog><script>
+const $=s=>document.querySelector(s),count=$('#count'),rate=$('#rate'),total=$('#total'),modal=$('#modal'),sourceLang=$('#sourceLang'),draftLang=$('#draftLang');
+const workNames=['Перевод','Перевод с вёрсткой','С вёрсткой и аудитом'];
+const langNames={en:'Английский → русский (EN → RU)',zh:'Китайский → русский (ZH → RU)'};
+function estimateRubles(n, tariff) { return Math.max(2900, Math.ceil(n * tariff / 1800)); }
+function calc(){let zh=sourceLang.value==='zh',n=+count.value,ok=n>0&&count.validity.valid;
+ count.required=!zh;
+ $('#countLabel').textContent=zh?'Знаков с пробелами (если известно)':'Знаков с пробелами';
+ [...rate.options].forEach((o,i)=>o.text=workNames[i]+(zh?'':' · '+o.value+' ₽/стр.'));
+ const invalid=!ok&&(!zh||count.value!==''||count.validity.badInput);
+ $('#estimate').disabled=invalid;
+ count.setAttribute('aria-invalid',invalid);
+ total.classList.toggle('error',invalid);
+ total.classList.toggle('individual',zh);
+ $('#rateText').textContent=rate.selectedIndex===2?rate.selectedOptions[0].text:"";
+ total.textContent=zh&&invalid?'Введите целое число от 1 до 99 999 999':zh?'Индивидуально':ok?estimateRubles(n,rate.value).toLocaleString('ru')+' ₽':'Введите целое число от 1 до 99 999 999'}
+count.oninput=rate.onchange=sourceLang.onchange=calc;calc();
+const nextFD = $('#nextFD'), leadFrame = $('#leadFrame'), leadLoading = $('#leadLoading'), leadFormShell = $('#leadFormShell');
+let activeFormUrl = '';
+leadFrame.addEventListener('load', () => { if (activeFormUrl) leadLoading.hidden = true; });
+let requestKind;
+
+function updateRequest() {
+ const language = draftLang.value;
+ sourceLang.value = language;
+ calc();
+ const isQuote = requestKind === 'estimate';
+ const trial = requestKind === 'trial';
+ const valid = !isQuote || !$('#estimate').disabled;
+ const individual = language === 'zh' || !isQuote;
+ const service = isQuote ? rate.value : requestKind;
+ const estimate = trial ? '0' : individual ? 'pending' : String(estimateRubles(Number(count.value), rate.value));
+ const title = trial ? 'Бесплатный образец' : isQuote ? 'Запросить смету' : 'Обсудить проект';
+ $('#modalTitle').textContent = title;
+ const amount = trial ? 'Бесплатно' : individual ? 'Индивидуально' : total.textContent;
+ $('#requestSummary').textContent = valid
+   ? [langNames[language], isQuote ? workNames[rate.selectedIndex] : title, amount].join(' · ')
+   : 'Для сметы вернитесь к калькулятору и укажите корректный объём.';
+ $('#leadNote').textContent = valid ? (trial ? 'Оставьте контакты. Согласуем 1–2 страницы и подготовим бесплатный образец до одного рабочего дня.' : 'Оставьте контакты и кратко опишите задачу. Согласуем объём работы, сроки и стоимость.') : 'Закройте окно, уточните объём в калькуляторе и откройте смету снова.';
+ nextFD.setAttribute('aria-disabled', String(!valid));
+ leadFormShell.hidden = !valid;
+ if (!valid) {
+   nextFD.removeAttribute('href');
+   if (activeFormUrl) { activeFormUrl = ''; leadFrame.src = 'about:blank'; }
+   return;
+ }
+ const url = new URL('https://formdesigner.ru/form/view/248304');
+ url.searchParams.set('language', language === 'zh' ? 'ZH-RU' : 'EN-RU');
+ url.searchParams.set('service', service);
+ url.searchParams.set('estimate', estimate);
+ nextFD.href = url.href;
+ url.pathname = '/form/iframe/248304';
+ if (activeFormUrl !== url.href) {
+   activeFormUrl = url.href;
+   leadLoading.hidden = false;
+   leadFrame.src = activeFormUrl;
+ }
+}
+
+document.querySelectorAll('[data-open]').forEach(button => {
+ button.onclick = () => {
+   requestKind = button.id === 'estimate' ? 'estimate' : button.closest('header') ? 'project' : 'trial';
+   draftLang.value = sourceLang.value;
+   updateRequest();
+   modal.showModal();
+ };
+});
+draftLang.onchange = updateRequest;
+modal.addEventListener('close', () => { activeFormUrl = ''; leadLoading.hidden = true; leadFrame.src = 'about:blank'; });
+const motion=matchMedia('(prefers-reduced-motion: reduce)');
+const menu=$('#menu'),nav=$('#nav');function show(on){nav.classList.toggle('open',on);menu.setAttribute('aria-expanded',on);menu.textContent=on?'×':'☰'}
+menu.onclick=()=>{
+ const open=!nav.classList.contains('open');show(open);
+ if(open)nav.querySelector('a').focus()
+};
+function outside(e){if(nav.classList.contains('open')&&!nav.contains(e.target)&&!menu.contains(e.target))show(false)}
+document.addEventListener('pointerdown',outside);
+document.addEventListener('focusin',outside);
+nav.onclick=()=>show(false);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){show(false);menu.focus()}});
+matchMedia('(max-width:950px)').onchange=()=>show(false);
+$('#ask').onclick=async()=>{try{await navigator.clipboard.writeText($('#question').innerText);$('#ask').textContent='Вопрос скопирован ✓'}catch{getSelection().selectAllChildren($('#question'));$('#ask').textContent='Скопируйте выделенный вопрос'}};
+
+// Keep the exact price readable during input. Highlight only an explicit tariff change.
+function reveal(el){
+ if(motion.matches||!el.animate)return;
+ el.getAnimations().filter(a=>a.id==='feedback').forEach(a=>a.cancel());
+ el.animate([{opacity:.55,transform:'translateY(3px)'},{opacity:1,transform:'none'}],
+ {id:'feedback',duration:180,easing:'cubic-bezier(.23,1,.32,1)'});
+}
+rate.addEventListener('change',()=>{if(!$('#estimate').disabled)reveal(total)});
+const proof=$('.proof'),first=proof.querySelector('.original').innerHTML,second=proof.querySelector('.translated').innerHTML;
+let example=1;
+function scan(){if(motion.matches)return;proof.classList.remove('scan');void proof.offsetWidth;proof.classList.add('scan')}
+scan();
+proof.onpointermove=e=>{
+ if(motion.matches||e.pointerType!=='mouse')return;
+ const r=proof.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+ proof.style.setProperty('--x',100*x+'%');
+ proof.style.setProperty('--ry',(x-.5)*6+'deg');
+ proof.style.setProperty('--rx',(.5-y)*5+'deg');
+};
+proof.onpointerleave=()=>['--ry','--rx','--x'].forEach(k=>proof.style.removeProperty(k));
+function changeExample(){
+ example=3-example;
+ $('.original').innerHTML=example===1?first:first.split('<h3>')[0].replace('04.2','06.1')+'<h3>Conveyor settings</h3><p>Select <b>BELT SPEED</b>. The display shows the current speed in m/min.</p><table><thead><tr><th>Mode</th><th>Speed, m/min</th></tr></thead><tbody><tr><td>Infeed</td><td>12</td></tr><tr><td>Outfeed</td><td>15</td></tr></tbody></table>';
+ $('.translated').innerHTML=example===1?second:second.split('<h3>')[0].replace('04.2','06.1')+'<h3>Настройки конвейера</h3><p>Выберите <b>BELT SPEED</b>. На экране появится текущая скорость ленты в м/мин.</p><table><thead><tr><th>Режим</th><th>Скорость, м/мин</th></tr></thead><tbody><tr><td>Подача</td><td>12</td></tr><tr><td>Отвод</td><td>15</td></tr></tbody></table>';
+ $('#page').textContent='Пример '+example+' из 2';
+ scan();
+}
+$('#forward').onclick=$('#back').onclick=changeExample;
+new MutationObserver(() => reveal($('#ask'))).observe($('#ask'), {childList:true});
+</script></html>
