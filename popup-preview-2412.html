@@ -339,7 +339,7 @@ footer{flex-wrap:wrap}.legal a{text-decoration:underline}#nextFD[aria-disabled=t
   <header class="lead-dialog-head"><div><span class="lead-brand">UNIUMM</span><h3 id="modalTitle">Заявка на перевод</h3></div><button class="close" type="button" aria-label="Закрыть" onclick="modal.close()">×</button></header>
   <div class="lead-dialog-body">
     <aside class="lead-brief">
-      <label for="draftLang">Язык оригинала<select id="draftLang"><option value="en">Английский → русский (EN → RU)</option><option value="zh">Китайский → русский (ZH → RU)</option></select></label>
+      <label for="draftLang">Язык оригинала<select id="draftLang"><option value="en">Английский → русский</option><option value="zh">Китайский → русский</option></select></label>
       <p class="lead-summary" id="requestSummary" aria-live="polite"></p>
       <p class="lead-note" id="leadNote">Расскажите о задаче. Свяжемся с вами и согласуем дальнейшие шаги.</p>
       <p class="legal lead-legal"><a href="privacy.html" target="_blank" rel="noopener">Политика обработки ПДн</a> · <a href="consent.html" target="_blank" rel="noopener">Согласие на обработку ПДн</a></p>
@@ -386,7 +386,7 @@ function updateRequest() {
  $('#modalTitle').textContent = title;
  const amount = trial ? 'Бесплатно' : individual ? 'Индивидуально' : total.textContent;
  $('#requestSummary').textContent = valid
-   ? [langNames[language], isQuote ? workNames[rate.selectedIndex] : title, amount].join(' · ')
+   ? [trial ? '1–2 страницы' : isQuote ? workNames[rate.selectedIndex] : title, amount].join(' · ')
    : 'Для сметы вернитесь к калькулятору и укажите корректный объём.';
  $('#leadNote').textContent = valid ? (trial ? 'Оставьте контакты. Согласуем 1–2 страницы и подготовим бесплатный образец до одного рабочего дня.' : 'Оставьте контакты и кратко опишите задачу. Согласуем объём работы, сроки и стоимость.') : 'Закройте окно, уточните объём в калькуляторе и откройте смету снова.';
  nextFD.setAttribute('aria-disabled', String(!valid));
@@ -401,7 +401,7 @@ function updateRequest() {
  url.searchParams.set('service', service);
  url.searchParams.set('estimate', estimate);
  nextFD.href = url.href;
- url.pathname = '/form/iframe/248304';
+ // Embed the same verified direct form URL; preserve all GET parameters.
  if (activeFormUrl !== url.href) {
    activeFormUrl = url.href;
    leadLoading.hidden = false;
